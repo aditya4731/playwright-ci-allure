@@ -1,5 +1,7 @@
 # playwright-ci-allure
 
+[![tests](https://github.com/aditya4731/playwright-ci-allure/actions/workflows/tests.yml/badge.svg)](https://github.com/aditya4731/playwright-ci-allure/actions) ![License: MIT](https://img.shields.io/badge/license-MIT-blue) [![Allure report](https://img.shields.io/badge/Allure-report-FF6F00)](https://aditya4731.github.io/playwright-ci-allure/)
+
 UI test suite for [SauceDemo](https://www.saucedemo.com) using Python, pytest-playwright and Allure, wired to a GitHub Actions pipeline.
 
 ## Features
